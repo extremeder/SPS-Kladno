@@ -1,6 +1,8 @@
-cislo1 = int(input("Zadejte prvni cislo: "))
-cislo2 = int(input("Zadejte druhe cislo: "))
+nakup = ["M4", "AK-47", "AWP"]
+nakup.remove("M4")
+nakup.sort()
 
-print("Soucet", cislo1, "a", cislo2, "je", cislo1 + cislo2)
-print("Rozdil", cislo1, "a", cislo2, "je", cislo1 - cislo2)
-print("Soucin", cislo1, "a", cislo2, "je", cislo1 * cislo2)
+for i, polozka in enumerate(nakup, start=1):
+    print(f"{i}. {polozka}")
+
+print(flen(nakup))
